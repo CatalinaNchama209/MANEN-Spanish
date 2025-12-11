@@ -1,0 +1,521 @@
+<!DOCTYPE html> 
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MANENTECH </title>
+
+  <!-- Inter + FontAwesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Loader -->
+  <div id="loader">
+    <div class="spinner"></div>
+    <p>Iniciando MANENTECH…</p>
+  </div>
+
+  <!-- Background canvas (one instance only) -->
+  <canvas id="bg"></canvas>
+
+  <!-- Header -->
+  <header class="site-header">
+    
+     <a href="#home" class="logo">
+      <img src="assets/Capturelog.PNG" alt="MANENTECH logo" class="logo-img">
+    </a>
+
+    <button class="nav-toggle" aria-expanded="false" aria-label="Alternar navegación">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+
+    <!-- Nav -->
+<nav class="nav">
+  <a href="#home" class="nav-link">Inicio</a>
+  <a href="#about" class="nav-link">Sobre mí</a>
+  <a href="#skills" class="nav-link">Habilidades</a>
+  <a href="#experience" class="nav-link">Experiencia</a>
+  <a href="#cv" class="nav-link">CV y Resume</a> 
+  <a href="#certificates" class="nav-link">Certificados</a>
+  <a href="#projects" class="nav-link">Proyectos</a>
+  <a href="#achievements" class="nav-link">Logros</a>
+  <a href="#contact" class="nav-link cta">Contacto</a>
+</nav>
+
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero reveal">
+    <div class="hero-inner">
+      <div class="hero-avatar">
+      
+        <span class="status-badge">Disponible para trabajar</span>
+      </div>
+
+      <p class="eyebrow">Diseñadora de Interfaz y Experiencia de Usuario | Asistente Virtual | Soporte Técnico e Infraestructura TI</p>
+
+      <h1>
+        Hola, soy <span class="accent">María Amparo</span><br>
+        Creando <span class="highlight">Experiencias</span> 
+        <span class="highlight">Digitales Hermosas</span> y
+        <span class="highlight">Fáciles de Usar</span>
+      </h1>
+
+      <p class="sub">
+        Profesional creativa y orientada al detalle con sólida experiencia en
+        <strong>diseño</strong>, <strong>soporte técnico</strong> y
+        <strong>gestión de proyectos</strong>. Convierto ideas en productos centrados en el usuario que inspiran y funcionan.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#contact" class="btn primary pulse">🚀 Colaboremos</a>
+        <a href="#projects" class="btn ghost">🎨 Ver mi trabajo</a>
+      </div>
+
+      <div class="social-links">
+        <a href="https://www.linkedin.com/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/dashboard" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="mailto:cndohoebana@gmail.com" aria-label="Correo"><i class="fas fa-envelope"></i></a>
+        <a href="https://instagram.com/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </section>
+
+<!-- About -->
+<section id="about" class="about section reveal">
+  <div class="container about-grid">
+    <!-- Left column (text) -->
+    <div class="about-text">
+      <h2>Sobre mí</h2>
+      <p class="lead">
+        Soy una persona responsable, adaptable y con actitud positiva.
+        Disfruto ayudar a los demás, aprender continuamente y trabajar en equipo.
+        Profesionalmente, cuento con experiencia en diseño de interfaz y experiencia de usuario,
+        asistencia virtual, soporte técnico, infraestructura TI y reparación de ordenadores.
+        Me caracterizo por un enfoque práctico, comunicación clara y orientación a soluciones.
+      </p>
+      <p>
+        Con una sólida formación en <strong>Ciencias de la Computación</strong>, combino creatividad, resolución de problemas y conocimientos técnicos. Mi trabajo abarca diseño UI/UX, soporte TI, diseño gráfico y asistencia virtual — siempre enfocado en eficiencia, claridad e innovación.
+      </p>
+      <p>
+        He colaborado con equipos en proyectos académicos y profesionales, apoyado organizaciones con soluciones TI y diseñado productos digitales que mejoran la experiencia de usuario. Mi capacidad para realizar múltiples tareas — desde gestionar agendas como secretaria, hasta conducir programas de radio en español y ofrecer soporte técnico rápido — demuestra mi adaptabilidad.
+      </p>
+      <p>
+        Apasionada por el crecimiento y el impacto, busco ayudar a empresas y equipos a tener éxito combinando <strong>tecnología, diseño y habilidades organizativas</strong>. Ya sea construyendo plataformas digitales, apoyando usuarios o diseñando soluciones creativas, abordo cada proyecto con dedicación y detalle.
+      </p>
+
+      <!-- Stats under text -->
+      <div class="about-stats">
+        <div class="stat-card">
+          <h3>3+</h3>
+          <p>Años de experiencia</p>
+        </div>
+        <div class="stat-card">
+          <h3>30+</h3>
+          <p>Proyectos completados</p>
+        </div>
+        <div class="stat-card">
+          <h3>2+</h3>
+          <p>Roles de liderazgo</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right column (photo) -->
+    <div class="about-photo">
+      <div class="photo-card">
+        <img src="assets/maria.jpg" alt="Retrato de María Amparo" class="profile-img">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills -->
+<section id="skills" class="section reveal">
+  <div class="container">
+    <h2>Habilidades y Herramientas</h2>
+    <div class="skills-grid">
+      <div class="card">
+        <h3>Habilidades</h3>
+        <div class="bar" data-skill="Investigación"></div>
+        <div class="bar" data-skill="Resolución de problemas"></div>
+        <div class="bar" data-skill="Soporte técnico y solución de incidentes"></div>
+        <div class="bar" data-skill="Fundamentos de redes"></div>
+        <div class="bar" data-skill="Diseño web responsive (HTML, CSS, JavaScript)"></div>
+        <div class="bar" data-skill="Desarrollo Android (Android Studio)"></div>
+        <div class="bar" data-skill="Conocimientos de SEO"></div>
+        <div class="bar" data-skill="Planificación y gestión de proyectos"></div>
+        <div class="bar" data-skill="Relaciones con clientes y comunicación"></div>
+        <div class="bar" data-skill="Gestión de equipos y tiempo"></div>
+        <div class="bar" data-skill="Adaptabilidad y creatividad"></div>
+        <div class="bar" data-skill="Atención al detalle"></div>
+        <div class="bar" data-skill="Diseño"></div>
+      </div>
+
+      <div class="card">
+        <h3>Herramientas</h3>
+        <div class="bar" data-skill="Canva, Figma, CorelDraw, Photoshop"></div>
+        <div class="bar" data-skill="Framer, Webflow"></div>
+        <div class="bar" data-skill="Google Workspace, Trello, Zoom, Asana, Calendly"></div>
+        <div class="bar" data-skill="Suite Microsoft Office"></div>
+        <div class="bar" data-skill="GitHub, Git Bash, Dev++, Visual Studio Code"></div>
+        <div class="bar" data-skill="PowerShell, CMD, Windows Cliente-Servidor"></div>
+        <div class="bar" data-skill="VirtualBox, Cisco Packet Tracer"></div>
+        <div class="bar" data-skill="AnyDesk"></div>
+        <div class="bar" data-skill="Android Studio"></div>
+        <div class="bar" data-skill="PostgreSQL"></div>
+         <div class="bar" data-skill="PHP y MySQL"></div>
+        <div class="bar" data-skill="Jupyter Notebook"></div>
+        <div class="bar" data-skill="PuTTY, pgAdmin"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Experience -->
+  <section id="experience" class="section alt reveal">
+    <div class="container">
+      <h2>Experiencia profesional</h2>
+      <ol class="timeline">
+         <li>
+          <div class="tl-point"></div>
+          <div class="tl-card card">
+            <h3>Diseñadora Gráfica • Centre for Comtemporary Pan-Africanism</h3>
+            <p class="muted">Accra, Ghana • 2025</p>
+            <ul class="bullets">
+              <li>Desarrollo de contenido visual para campañas institucionales.</li>
+              <li>Diseño creativo para fortalecer la identidad visual de la organización.</li>
+              <li>Promoción de valores panafricanos mediante diseño digital.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="tl-point"></div>
+          <div class="tl-card card">
+            <h3>Auxiliar de TI (Prácticas) • Valley View University</h3>
+            <p class="muted">Accra, Ghana • Jun 2023 – 2025</p>
+            <ul class="bullets">
+              <li>Brindé soporte técnico a personal y estudiantes, solucionando problemas de hardware y software.</li>
+              <li>Mantuvé los sistemas de red del campus y apoyé la seguridad de la información.</li>
+              <li>Apoyé operaciones de plataformas digitales y mejoras de proceso.</li>
+            </ul>
+          </div>
+        </li>
+
+        <li>
+          <div class="tl-point"></div>
+          <div class="tl-card card">
+            <h3>Secretaria • Ladies in Tech, Valley View University</h3>
+            <p class="muted">Accra, Ghana • 2024 – 2025</p>
+            <ul class="bullets">
+              <li>Gestioné tareas administrativas, agendas y comunicaciones.</li>
+              <li>Coordiné eventos y talleres para promover a las mujeres en tecnología.</li>
+              <li>Mantuve registros precisos para asegurar operaciones fluidas.</li>
+            </ul>
+          </div>
+        </li>
+
+        <li>
+          <div class="tl-point"></div>
+          <div class="tl-card card">
+            <h3>Representante Estudiantil • Valley View University</h3>
+            <p class="muted">Accra, Ghana • 2024 – 2025</p>
+            <ul class="bullets">
+              <li>Enlace entre estudiantes y la administración universitaria.</li>
+              <li>Representación de necesidades académicas y extracurriculares.</li>
+              <li>Participación en la toma de decisiones para mejorar la vida en el campus.</li>
+            </ul>
+          </div>
+        </li>
+
+        <li>
+          <div class="tl-point"></div>
+          <div class="tl-card card">
+            <h3>Locutora • Valley View University</h3>
+            <p class="muted">Accra, Ghana • 2023 – 2025</p>
+            <ul class="bullets">
+              <li>Presentación de un programa de radio bilingüe en español.</li>
+              <li>Interpretación en vivo de inglés a español durante entrevistas y debates.</li>
+              <li>Traducción de contenidos educativos.</li>
+              <li>Enseñanza básica de español al aire para estudiantes y audiencias generales.</li>
+              <li>Coordinación de grabaciones y programación con el equipo técnico.</li>
+              <li>Clases de español para niños mediante actividades dinámicas e interactivas.</li>
+            </ul>
+          </div>
+        </li>
+
+        <li>
+          <div class="tl-point"></div>
+          <div class="tl-card card">
+            <h3>Diseñadora Gráfica • International Students Association</h3>
+            <p class="muted">Valley View University • 2022</p>
+            <ul class="bullets">
+              <li>Creé materiales promocionales para eventos, aumentando la participación.</li>
+              <li>Incrementé el engagement estudiantil mediante contenidos visuales atractivos.</li>
+              <li>Alineé conceptos de diseño con la identidad institucional.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CV & Resume Section -->
+<section id="cv" class="section reveal">
+  <div class="container">
+    <h2>Mi CV y Hoja de vida</h2>
+    <p class="muted">Descarga mi CV y hoja de vida más recientes aquí:</p>
+    <div class="cv-buttons">
+      <a href="assets/cv disenado.pdf" target="_blank" class="btn primary">📄 Ver CV</a>
+      <a href="assets/Resume of VA.pdf" target="_blank" class="btn ghost">📑 Ver hoja de vida</a>
+    </div>
+  </div>
+</section>
+
+  <!-- Certificates (NEW, separated) -->
+  <section id="certificates" class="section alt reveal">
+    <div class="container">
+      <h2>Certificados</h2>
+      <div class="edu-grid">
+        <div class="card">
+          <h3>Profesionales y Técnicos</h3>
+          <ul class="bullets">
+            <li>Information Technology Infrastructure Library (ITIL)</li>
+            <li>Responsive Web Design</li>
+            <li>Introducción a la Concienciación sobre Ciberseguridad</li>
+            <li>Data Science and Analytics</li>
+            <li>Fundamentos de Soporte Técnico</li>
+            <li>The Bits and Bytes of Computer Networking</li>
+            <li>Experiencia práctica con Infraestructura TI</li>
+            <li>Convertirse en un usuario avanzado de sistemas operativos</li>
+             <li>Design Like a Pro: Complete UX and UI Course</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Asistente virtual y Diseño</h3>
+          <ul class="bullets">
+            <li>Virtual Assistant — <strong>ALX</strong></li>
+            <li>Virtual Assistant — <strong>Alison</strong></li>
+            <li>Graphic Designer — <strong>Alison</strong></li>
+            <li>Seminario de redacción de proyectos</li>
+            <li>Liderazgo efectivo</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Otros</h3>
+          <ul class="bullets">
+            <li>Formulación y Maestría en Cuidado de la Piel</li>
+            <li>Estudiante Internacional del Año</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- Projects (carousel) -->
+<section id="projects" class="section reveal">
+  <div class="container">
+    <h2>Proyectos seleccionados</h2>
+
+    <!-- START: carousel wrapper (no cambios dentro de cada project-card) -->
+    <div class="carousel" id="projects-carousel" aria-label="Carrusel de proyectos">
+      <button class="carousel-btn prev" aria-label="Proyecto anterior">‹</button>
+
+      <div class="carousel-viewport">
+        <div class="carousel-track">
+          <!-- ALL your project cards go here unchanged -->
+          <article class="project-card" tabindex="0" data-project="p1">
+            <div class="project-media"><img src="assets/picQA.jpg" alt="Vista previa UniQAMS"></div>
+            <div class="project-body"><h3>UniQAMS — Sistema de Aseguramiento de Calidad</h3><p>Acreditación, evaluaciones y auditorías mediante una aplicación centralizada.</p></div>
+          </article>
+
+          <article class="project-card" tabindex="0" data-project="p2">
+            <div class="project-media"><img src="assets/colorpic.PNG" alt="Herramienta de reemplazo de color"></div>
+            <div class="project-body"><h3>Reemplazo de color en imagen</h3><p>Sube imágenes y reemplaza colores con vista previa instantánea.</p></div>
+          </article>
+
+          <article class="project-card" tabindex="0" data-project="p6">
+            <div class="project-media"><img src="assets/Dog Owner (1).png" alt="Interfaz PAWPAL"></div>
+            <div class="project-body">
+              <h3>PAWPAL – Dueño de perro</h3>
+              <p>Una aplicación pensada para dueños de perros: gestionar perfiles de mascotas, historiales de vacunación y datos de salud, además de administrar la información del usuario.</p>
+            </div>
+          </article>
+
+          <article class="project-card" tabindex="0" data-project="p5">
+            <div class="project-media"><img src="assets/Productos.png" alt="Diseño de marketplace"></div>
+            <div class="project-body">
+              <h3>MANEN Marketplace</h3>
+              <p>Un marketplace digital diseñado para Guinea Ecuatorial, donde los usuarios pueden comprar y vender muebles, ropa, coches y electrónicos.</p>
+            </div>
+          </article>
+
+          <article class="project-card" tabindex="0" data-project="va1">
+            <div class="project-media"><img src="assets/VA4.png" alt="Gestión VA"></div>
+            <div class="project-body"><h3>Gestión de correo y calendario para consultor de pequeñas empresas</h3><p>Automatización de reuniones, recordatorios y flujos de trabajo.</p></div>
+          </article>
+
+          <article class="project-card" tabindex="0" data-project="va2">
+            <div class="project-media"><img src="assets/VA5.jpg" alt="Automatización de correo"></div>
+            <div class="project-body"><h3>Proyecto VA — Automatización de correo y tareas</h3><p>Gestión inteligente de bandeja de entrada y enrutamiento de tareas.</p></div>
+          </article>
+
+          <article class="project-card" tabindex="0" data-project="va3">
+            <div class="project-media"><img src="assets/VA2.jpg" alt="Soporte VA"></div>
+            <div class="project-body"><h3>Asistencia de soporte al cliente para e-commerce</h3><p>Sistema de tickets para mejorar la satisfacción del cliente.</p></div>
+          </article>
+
+          <article class="project-card" tabindex="0" data-project="va4">
+            <div class="project-media"><img src="assets/VA1.jpg" alt="Entrada de datos VA"></div>
+            <div class="project-body"><h3>Proyecto VA — Automatización de entrada de datos</h3><p>Automatización confiable de flujos de trabajo repetitivos.</p></div>
+          </article>
+          <!-- /project cards -->
+        </div>
+      </div>
+
+      <button class="carousel-btn next" aria-label="Siguiente proyecto">›</button>
+    </div>
+    <!-- END: carousel wrapper -->
+
+    <!-- Graphic Design Gallery -->
+    <div class="design-gallery">
+      <h3>Muestras de diseño gráfico</h3>
+      <div class="design-grid">
+        <div class="design-card"><img src="assets/1 (1).png" alt="Muestra de diseño 1" class="design-img"></div>
+        <div class="design-card"><img src="assets/2 (1).png" alt="Muestra de diseño 2" class="design-img"></div>
+        <div class="design-card"><img src="assets/3.png" alt="Muestra de diseño 3" class="design-img"></div>
+        <div class="design-card"><img src="assets/4.png" alt="Muestra de diseño 4" class="design-img"></div>
+      </div>
+      <div class="view-all">
+        <a href="https://drive.google.com/drive/folders/1iWuANYupXghd9NqGLqmuJF1W1Qc-hwUl"
+           target="_blank" class="btn primary">🎨 Ver más diseños</a>
+      </div>
+    </div>
+
+  <!-- Modal -->
+<dialog id="project-modal" class="modal">
+  <div class="modal-content">
+    <button class="modal-close" aria-label="Cerrar modal">✕</button>
+    <h3 id="modal-title">Título del proyecto</h3>
+    <p class="muted" id="modal-subtitle">Subtítulo</p>
+    <div class="modal-grid">
+      <div class="modal-media"><img id="modal-img" src="" alt=""></div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+    <div class="modal-actions">
+      <a id="modal-link" class="btn primary" target="_blank" rel="noopener">🚀 Probar en vivo</a>
+    </div>
+  </div>
+</dialog>
+
+</section>
+
+  <!-- Achievements -->
+<section id="achievements" class="section reveal">
+  <div class="container">
+    <h2>Logros y Certificaciones</h2>
+    <p class="muted">Una colección de certificaciones, premios y reconocimientos que demuestran mi experiencia.</p>
+
+    <div class="grid achievements-grid">
+      <!-- Certificate 1 -->
+      <div class="achievement-card">
+        <img src="assets/grad1.jpg" alt="ALX Virtual Assistant" class="cert-img" data-pdf="assets/VA1.pdf">
+        <h3>Graduada en Ciencias de la Computación</h3>
+      </div>
+
+      <!-- Certificate 3 -->
+      <div class="achievement-card">
+        <img src="assets/inter2.jpg" alt="Alison Graphic Designer" class="cert-img" data-pdf="assets/VA3.pdf">
+        <h3>Mejor estudiante internacional</h3>
+      </div>
+
+      <!-- Certificate 4 -->
+      <div class="achievement-card">
+        <img src="assets/Outstanding.jpg" alt="Certificación ITIL" class="cert-img" data-pdf="assets/VA4.pdf">
+        <h3>Estudiante más destacada del año</h3>
+      </div>
+
+      <!-- Certificate 2 -->
+      <div class="achievement-card">
+        <img src="assets/googl1.PNG" alt="Alison Virtual Assistant" class="cert-img" data-pdf="assets/VA2.pdf">
+        <h3>Soporte técnico de Google</h3>
+      </div>
+    </div>
+
+    <!-- NEW: View More button -->
+    <div class="view-all">
+      <a href="https://drive.google.com/drive/folders/1UTj1NoRfyup7xgCpsDp0ddk0z8FN3e7V?usp=sharing"
+         target="_blank"
+         class="btn primary">
+         📂 Ver más logros y certificados
+      </a>
+    </div>
+  </div>
+</section>
+
+  <!-- Contact -->
+  <section id="contact" class="section reveal">
+    <div class="container">
+      <h2>Trabajemos juntos</h2>
+      <div class="contact-grid">
+        <div class="card">
+          <h3>Detalles de contacto</h3>
+          <ul class="bullets">
+            <li><strong>Correo:</strong> <a href="mailto:cndohoebana@gmail.com">cndohoebana@gmail.com</a></li>
+            <li><strong>Teléfono:</strong> <a href="tel:+233555678007">+233 55 567 8007</a></li>
+          </ul>
+        </div>
+
+        <form class="card contact-form"
+              action="https://formspree.io/f/manbvgkn"
+              method="POST"
+              accept-charset="UTF-8">
+          <h3>Enviar un mensaje</h3>
+          <label>
+            <span>Nombre</span>
+            <input name="name" type="text" required>
+          </label>
+          <label>
+            <span>Correo</span>
+            <input name="email" type="email" required>
+          </label>
+          <label>
+            <span>Mensaje</span>
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <input type="hidden" name="_captcha" value="false">
+          <button class="btn primary" type="submit">Enviar</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="brand-foot">MANENTECH</p>
+        <p class="muted tiny">© <span id="year"></span> Diseñado por María Amparo</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="#about">Acerca</a></li>
+        <li><a href="#projects">Proyectos</a></li>
+        <li><a href="#experience">Experiencia</a></li>
+        <li><a href="#certificates">Certificados</a></li>
+        <li><a href="#contact">Contacto</a></li>
+      </ul>
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/dashboard" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+        <a href="mailto:cndohoebana@gmail.com">Correo</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
